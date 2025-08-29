@@ -1,0 +1,9 @@
+com\example\hiring\client\HiringClient.class
+com\example\hiring\model\GenerateWebhookRequest.class
+com\example\hiring\HiringApplication.class
+com\example\hiring\model\GenerateWebhookResponse.class
+com\example\hiring\store\SolutionStore.class
+com\example\hiring\client\HiringClient$SubmitBody.class
+META-INF\spring-configuration-metadata.json
+com\example\hiring\config\AppProps.class
+com\example\hiring\runner\StartupRunner.class

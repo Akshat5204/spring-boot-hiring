@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "name": "app.hiring",
+      "type": "com.example.hiring.config.AppProps",
+      "sourceType": "com.example.hiring.config.AppProps"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.hiring.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.AppProps"
+    },
+    {
+      "name": "app.hiring.email",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.AppProps"
+    },
+    {
+      "name": "app.hiring.generate-path",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.AppProps"
+    },
+    {
+      "name": "app.hiring.name",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.AppProps"
+    },
+    {
+      "name": "app.hiring.reg-no",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.AppProps"
+    },
+    {
+      "name": "app.hiring.submit-path",
+      "type": "java.lang.String",
+      "sourceType": "com.example.hiring.config.AppProps"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,19 @@
+﻿server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:hiring;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+  h2:
+    console:
+      enabled: true
+
+app:
+  hiring:
+    base-url: "https://bfhldevapigw.healthrx.co.in"
+    generate-path: "/hiring/generateWebhook/JAVA"
+    submit-path: "/hiring/testWebhook/JAVA"
+    name: "Akshat Anand"       # <-- change
+    regNo: "22BCE9118"      # <-- change
+    email: "akshat.22bce9118@vitapstudent.ac.in"  # <-- change
